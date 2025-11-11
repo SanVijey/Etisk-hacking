@@ -4,7 +4,7 @@
 
 This repository contains the implementation of a comprehensive Man-in-the-Middle attack suite for ethical hacking education, consisting of ARP spoofing, traffic interception and analysis, and DNS spoofing tools.
 
-## 🏗️ Lab Setup
+## Lab Setup
 
 ### Prerequisites
 - **Kali Linux VM** (Attacker) with Python 3, Scapy, Wireshark/tcpdump
@@ -20,7 +20,7 @@ Victim VM:        192.168.1.10    (Browser, client tools)
 Attacker VM:      192.168.1.100   (Kali with this toolkit)
 ```
 
-## 📋 Project Structure
+## Project Structure
 
 ```
 ethical-hacking-lab/
@@ -33,7 +33,7 @@ ethical-hacking-lab/
 └── evidence/             # Screenshots, logs, analysis files
 ```
 
-## 🚀 Quick Start
+## Quick Start
 
 ### 1. Installation
 ```bash
@@ -93,7 +93,7 @@ sudo python3 traffic_interceptor.py --capture -i eth0 -d 600 --session-name "ful
 # Observe redirection to fake server pages
 ```
 
-## 📖 Detailed Usage
+## Detailed Usage
 
 ### ARP Spoofing Tool (`arp_spoof.py`)
 
@@ -198,30 +198,30 @@ sudo python3 dns_spoof.py -c my_targets.json -i eth0 --fake-server --fake-port 8
 - `evidence/fake_server_access.log` - Fake web server access log
 - PCAP files showing spoofed DNS responses
 
-## 📊 Lab Deliverables
+## Lab Deliverables
 
 All required deliverables are automatically organized into appropriate directories:
 
 ### **Task 1 Deliverables:**
-- ✅ `arp_spoof.py` script
-- ✅ ARP table screenshots (before/after) in `evidence/`
-- ✅ Attack timeline logs in `evidence/`
-- ✅ PCAP proving traffic flows through attacker (capture separately)
+-  `arp_spoof.py` script
+-  ARP table screenshots (before/after) in `evidence/`
+-  Attack timeline logs in `evidence/`
+-  PCAP proving traffic flows through attacker (capture separately)
 
 ### **Task 2 Deliverables:** 
-- ✅ `traffic_interceptor.py` script
-- ✅ PCAP files in `pcap_files/`
-- ✅ CSV extracts (URLs, DNS, protocols, top talkers) in `evidence/`
-- 📷 **Manual:** Wireshark screenshots with annotations
+-  `traffic_interceptor.py` script
+-  PCAP files in `pcap_files/`
+-  CSV extracts (URLs, DNS, protocols, top talkers) in `evidence/`
+-  **Manual:** Wireshark screenshots with annotations
 
 ### **Task 3 Deliverables:**
-- ✅ `dns_spoof.py` script + config file
-- ✅ DNS spoofing logs in `evidence/`
-- ✅ PCAP showing spoofed responses
-- 📷 **Manual:** Victim browser screenshots showing redirection
-- ✅ Web server access logs
+-  `dns_spoof.py` script + config file
+-  DNS spoofing logs in `evidence/`
+-  PCAP showing spoofed responses
+-  **Manual:** Victim browser screenshots showing redirection
+-  Web server access logs
 
-## 🔧 Troubleshooting
+##  Troubleshooting
 
 ### Common Issues
 
@@ -281,7 +281,7 @@ curl -v http://192.168.1.100
 nslookup google.com 192.168.1.100
 ```
 
-## 🛡️ Mitigation Strategies
+##  Mitigation Strategies
 
 ### ARP Spoofing Mitigation:
 - **Static ARP entries:** `arp -s 192.168.1.1 aa:bb:cc:dd:ee:ff`
@@ -301,7 +301,7 @@ nslookup google.com 192.168.1.100
 - **Certificate pinning:** Validate expected certificates
 - **Network monitoring:** Detect unusual traffic patterns
 
-## 📚 Educational Objectives
+##  Educational Objectives
 
 This lab demonstrates:
 
@@ -311,7 +311,7 @@ This lab demonstrates:
 4. **Defense-in-Depth:** Why multiple security layers are essential
 5. **Ethical Hacking Methodology:** Structured approach to security testing
 
-## ⚖️ Ethics and Legal Notice
+##  Ethics and Legal Notice
 
 **CRITICAL:** This toolkit is designed exclusively for educational purposes in controlled environments.
 
@@ -324,7 +324,7 @@ This lab demonstrates:
 
 **Unauthorized network attacks are illegal and will result in disciplinary action and/or prosecution.**
 
-## 🤝 Contributing
+##  Contributing
 
 This is an educational project. Improvements welcome:
 
@@ -333,11 +333,3 @@ This is an educational project. Improvements welcome:
 3. Commit changes (`git commit -am 'Add improvement'`)
 4. Push to branch (`git push origin feature/improvement`)
 5. Create Pull Request
-
-## 📄 License
-
-This project is licensed under the MIT License for educational use. See LICENSE file for details.
-
----
-
-**Remember:** With great power comes great responsibility. Use this knowledge to protect networks, not attack them.
