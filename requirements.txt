@@ -1,0 +1,21 @@
+# Python dependencies for Ethical Hacking Lab - MITM Attack Suite
+# Use in isolated lab environments only
+
+# Core packet manipulation library
+scapy>=2.4.5
+
+# Additional useful dependencies for network analysis
+netifaces>=0.11.0
+
+# For enhanced HTTP analysis (optional)
+requests>=2.28.0
+
+# Note: Some features may require additional system packages:
+# - tcpdump (for advanced packet capture)
+# - wireshark/tshark (for analysis)
+# - net-tools (for arp, ifconfig commands)
+# 
+# Install on Kali Linux with:
+# sudo apt update
+# sudo apt install python3-scapy tcpdump wireshark net-tools
+# pip3 install -r requirements.txt
