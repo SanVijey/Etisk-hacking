@@ -18,14 +18,14 @@ from scapy.all import sniff, send, IP, UDP, DNS, DNSQR, DNSRR
 # Default configuration - can be overridden by config file
 DEFAULT_CONFIG = {
     "target_domains": {
-        "facebook.com": "192.168.1.100",
-        "google.com": "192.168.1.100", 
-        "youtube.com": "192.168.1.100",
-        "twitter.com": "192.168.1.100",
-        "github.com": "192.168.1.100",
-        "example.com": "192.168.1.100"
+        "facebook.com": "10.38.1.116",
+        "google.com": "10.38.1.116", 
+        "youtube.com": "10.38.1.116",
+        "twitter.com": "10.38.1.116",
+        "github.com": "10.38.1.116",
+        "example.com": "10.38.1.116"
     },
-    "attacker_ip": "192.168.1.100"
+    "attacker_ip": "10.38.1.116"
 }
 
 def setup_evidence_directories():

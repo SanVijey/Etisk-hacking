@@ -1,0 +1,11 @@
+{
+  "target_domains": {
+    "facebook.com": "10.38.1.116",
+    "google.com": "10.38.1.116",
+    "youtube.com": "10.38.1.116",
+    "twitter.com": "10.38.1.116",
+    "github.com": "10.38.1.116",
+    "example.com": "10.38.1.116"
+  },
+  "attacker_ip": "10.38.1.116"
+}

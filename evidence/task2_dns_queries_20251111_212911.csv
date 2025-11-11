@@ -1,0 +1,13 @@
+Timestamp,Source_IP,Destination_IP,Query,Type
+2025-11-11 21:25:01,10.38.1.116,10.38.1.114,push.services.mozilla.com,Query
+2025-11-11 21:25:01,10.38.1.116,10.38.1.114,push.services.mozilla.com,Query
+2025-11-11 21:25:01,10.38.1.114,10.38.1.116,push.services.mozilla.com,Response
+2025-11-11 21:25:01,10.38.1.114,10.38.1.116,push.services.mozilla.com,Response
+2025-11-11 21:25:02,10.38.1.116,10.38.1.114,firefox.settings.services.mozilla.com,Query
+2025-11-11 21:25:02,10.38.1.114,10.38.1.116,firefox.settings.services.mozilla.com,Response
+2025-11-11 21:27:51,10.38.1.116,10.38.1.114,alive.github.com,Query
+2025-11-11 21:27:51,10.38.1.116,10.38.1.114,alive.github.com,Query
+2025-11-11 21:27:51,10.38.1.114,10.38.1.116,alive.github.com,Response
+2025-11-11 21:27:51,10.38.1.114,10.38.1.116,alive.github.com,Response
+2025-11-11 21:27:51,10.38.1.116,10.38.1.114,alive.github.com,Query
+2025-11-11 21:27:51,10.38.1.114,10.38.1.116,alive.github.com,Response

@@ -1,0 +1,7 @@
+Protocol,Count,Percentage
+IP,143,31.9%
+TCP,129,28.8%
+HTTPS,129,28.8%
+Other,21,4.7%
+UDP,14,3.1%
+DNS,12,2.7%

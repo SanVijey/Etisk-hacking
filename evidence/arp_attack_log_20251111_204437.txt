@@ -1,0 +1,13 @@
+# ARP Spoofing Attack Log
+# Started: 2025-11-11 20:44:37.804568
+# Victim IP: 10.38.1.117
+# Gateway IP: 10.38.1.114
+# Interface: eth0
+# Attacker MAC: 08:00:27:c1:7c:15
+
+# Victim MAC: 08:00:27:bf:d3:40
+# Gateway MAC: 08:00:27:be:22:e3
+
+# Attack timeline:
+[2025-11-11 20:45:39.262602] Sent 30 ARP spoofing rounds
+[2025-11-11 20:46:43.034967] Sent 60 ARP spoofing rounds
